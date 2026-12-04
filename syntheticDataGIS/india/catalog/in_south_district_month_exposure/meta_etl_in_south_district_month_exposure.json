@@ -1,0 +1,44 @@
+{
+  "rights": "CC-BY-4.0",
+  "temporal_extent": [
+    "2018-01-01",
+    "2023-12-31"
+  ],
+  "structure": "vector",
+  "geometry": "multipolygon",
+  "temporal_dimension": "1 month",
+  "epsg": "EPSG:4326",
+  "fields": [
+    "shapeid",
+    "pm25_mean",
+    "hot_days_p95"
+  ],
+  "attributes": [
+    "shapeid;geoBoundaries shapeID of the district;geoBoundaries;varchar;;;;",
+    "pm25_mean;Series of monthly mean PM2.5 (ACAG V6.GL.03, 0.1 degree) averaged over the grid cells inside each district, jsonb keyed by YYYY-MM-DD/YYYY-MM-DD;ACAG V6.GL.03;jsonb;micrograms/cubic meter;32964;5.57;95.39;2018-01-01;2023-12-31;2052499839",
+    "hot_days_p95;Series of the number of days in the month with daily maximum 2 m temperature (05-12 UTC maximum, ERA5-Land) above the district's own 95th percentile for 2018-2023, jsonb keyed by YYYY-MM-DD/YYYY-MM-DD;ERA5-Land;jsonb;days;;0;31;2018-01-01;2023-12-31;0"
+  ],
+  "local_epsg": "EPSG:4326",
+  "derive": [],
+  "service": [
+    "file"
+  ],
+  "source": "https://raw.githubusercontent.com/OHDSI/GIS/main/syntheticDataGIS/india/data/exposure_district_month_south.csv",
+  "file": [
+    "in_south_district_month_exposure"
+  ],
+  "extension": "csv",
+  "download": "wget",
+  "table": "in_south_district_month_exposure",
+  "format": "csv",
+  "dependency": [
+    "in_2021_adm2_geoboundaries"
+  ],
+  "etl_parameters": "-dialect sqlite -sql \"SELECT shapeID AS shapeid, JSON_GROUP_OBJECT(start_date || '/' || DATE(start_date, '+1 month', '-1 day'), pm25) AS pm25_mean, JSON_GROUP_OBJECT(start_date || '/' || DATE(start_date, '+1 month', '-1 day'), hot_days_p95) AS hot_days_p95 FROM (SELECT shapeID, DATE(PRINTF('%04d-%02d-01', year, month)) AS start_date, CAST(pm25 AS decimal) AS pm25, CAST(hot_days_p95 AS decimal) AS hot_days_p95 FROM in_south_district_month_exposure) GROUP BY shapeID\" -lco COLUMN_TYPES=\"pm25_mean=jsonb,hot_days_p95=jsonb\" -nlt NONE",
+  "custom_etl": "join",
+  "custom_parameters": "column;temp;shapeID;pm25_mean;jsonb;shapeID;hot_days_p95;jsonb",
+  "up": "true",
+  "podID": "gaia-db",
+  "update_frequency": "Never",
+  "checksum": "TBD"
+}

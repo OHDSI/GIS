@@ -2,12 +2,26 @@
 # Runs Achilles, the Data Quality Dashboard and Achilles::exportToAres() on the DuckDB CDM built by
 # build_cdm.R and writes an ARES data folder.
 #
-# Usage: Rscript run_ares_pipeline.R <cdm.duckdb> <work dir>
+# Usage: Rscript run_ares_pipeline.R <cdm.duckdb> <work dir> [source name]
 #   <work dir>/ares  receives the ARES data folder (<source>/<release>/...)
 # Achilles is taken from the installed package, so install the version you want to test first.
+#
+# The geographic export defaults to US counties/states. A dataset with other regions sets
+#   GEO_REGION_COLUMNS   e.g. "county=district_id,state=state"  (location columns holding the region ids)
+#   GEO_ID_SCHEME        e.g. "custom"                           (applied to both levels)
+#   GEO_BOUNDARY_PATH    folder with boundaries_county.geojson / boundaries_state.geojson
 args <- commandArgs(trailingOnly = TRUE)
 dbFile <- args[1]; work <- args[2]
-sourceName <- "OHDSI GIS tutorial dataset (synthetic)"
+sourceName <- if (length(args) >= 3) args[3] else "OHDSI GIS tutorial dataset (synthetic)"
+geoOptions <- list(minCellCount = 1)
+if (nzchar(Sys.getenv("GEO_REGION_COLUMNS"))) {
+  kv <- strsplit(strsplit(Sys.getenv("GEO_REGION_COLUMNS"), ",")[[1]], "=")
+  geoOptions$regionColumns <- stats::setNames(vapply(kv, `[`, "", 2), vapply(kv, `[`, "", 1))
+}
+if (nzchar(Sys.getenv("GEO_ID_SCHEME"))) {
+  geoOptions$regionIdScheme <- list(county = Sys.getenv("GEO_ID_SCHEME"), state = Sys.getenv("GEO_ID_SCHEME"))
+}
+if (nzchar(Sys.getenv("GEO_BOUNDARY_PATH"))) geoOptions$boundaryPath <- Sys.getenv("GEO_BOUNDARY_PATH")
 
 suppressMessages(library(DatabaseConnector))
 cat("Achilles", as.character(packageVersion("Achilles")), "| exportGeoToAres available:",
@@ -66,7 +80,7 @@ Achilles::exportToAres(
   connectionDetails = connectionDetails,
   cdmDatabaseSchema = "main", resultsDatabaseSchema = "main", vocabDatabaseSchema = "main",
   outputPath = file.path(work, "ares"),
-  geoOptions = list(minCellCount = 1)
+  geoOptions = geoOptions
 )
 
 # DQD output belongs next to the release's other files

@@ -7,3 +7,17 @@ isForeignKey,FIELD,PERSON,Conformance,Relational,Verification,ETHNICITY_CONCEPT_
 isForeignKey,FIELD,PERSON,Conformance,Relational,Verification,RACE_CONCEPT_ID,,,Synthetic GIS/SDOH Dataset,SYNTH-GIS,SYNTH-GIS,2026-10-05,20261005
 fkDomain,FIELD,PROCEDURE_OCCURRENCE,Conformance,Value,Verification,PROCEDURE_CONCEPT_ID,,,Synthetic GIS/SDOH Dataset,SYNTH-GIS,SYNTH-GIS,2026-10-05,20261005
 standardConceptRecordCompleteness,FIELD,OBSERVATION,Completeness,,Verification,UNIT_CONCEPT_ID,,,Synthetic GIS/SDOH Dataset,SYNTH-GIS,SYNTH-GIS,2026-10-05,20261005
+measurePersonCompleteness,TABLE,VISIT_OCCURRENCE,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measurePersonCompleteness,TABLE,DRUG_EXPOSURE,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measurePersonCompleteness,TABLE,PROCEDURE_OCCURRENCE,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measurePersonCompleteness,TABLE,MEASUREMENT,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measurePersonCompleteness,TABLE,OBSERVATION,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measurePersonCompleteness,TABLE,DRUG_ERA,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measurePersonCompleteness,TABLE,CONDITION_ERA,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+measureConditionEraCompleteness,TABLE,CONDITION_ERA,Completeness,,Validation,,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+isForeignKey,FIELD,CONDITION_OCCURRENCE,Conformance,Relational,Verification,CONDITION_CONCEPT_ID,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+isForeignKey,FIELD,LOCATION,Conformance,Relational,Verification,COUNTRY_CONCEPT_ID,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+isForeignKey,FIELD,PERSON,Conformance,Relational,Verification,ETHNICITY_CONCEPT_ID,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+isForeignKey,FIELD,PERSON,Conformance,Relational,Verification,RACE_CONCEPT_ID,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+standardConceptRecordCompleteness,FIELD,CONDITION_OCCURRENCE,Completeness,,Verification,CONDITION_CONCEPT_ID,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203
+sourceValueCompleteness,FIELD,CONDITION_OCCURRENCE,Completeness,,Verification,CONDITION_SOURCE_VALUE,,,Synthetic South India Exposure Dataset,SYNTH-INDIA,SYNTH-INDIA,2026-12-03,20261203

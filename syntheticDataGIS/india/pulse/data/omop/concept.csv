@@ -1,0 +1,23 @@
+concept_id,concept_name,domain_id,vocabulary_id
+9484,ADU/mV,Unit,WAVEFORM
+2082499961,HEA,WFE File Format,WAVEFORM
+2082499965,DAT,WFE File Format,WAVEFORM
+2082499966,II,WFE Lead,WAVEFORM
+2082499968,SAMPLERATE,WFE Lead,WAVEFORM
+2082499969,RESOLUTION,WFE Lead,WAVEFORM
+2082499971,Low signal quality,Qualifier Value,WAVEFORM
+2082499972,sps,Unit,WAVEFORM
+2082499974,Diagnostic ECG,Procedure,WAVEFORM
+2082499975,WFDB,WFE File Format,WAVEFORM
+2082599104,Heart rate from ECG,Measurement,TutorialLocal
+2082599107,ECG high-frequency noise level,Measurement,TutorialLocal
+2082599301,millisecond,Unit,TutorialLocal
+2082599302,beats per minute,Unit,TutorialLocal
+2082599303,millivolt,Unit,TutorialLocal
+2082599304,percent,Unit,TutorialLocal
+2082599310,Derived from waveform feature,Type Concept,TutorialLocal
+2082599511,Mean NN interval,Measurement,TutorialLocal
+2082599512,SDNN (SD of NN intervals),Measurement,TutorialLocal
+2082599513,RMSSD (root mean square of successive NN differences),Measurement,TutorialLocal
+2082599514,pNN50,Measurement,TutorialLocal
+2082599521,Tutorial R-peak HRV detector v1,Metadata,TutorialLocal

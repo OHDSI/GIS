@@ -1,0 +1,10 @@
+extension,needed,placeholder,next_step
+GIS,Monthly hot days (district 95th pct.),exposure_concept_id 0,New exposure concept (CVB)
+GIS,Monthly mean PM2.5 (satellite),Annual-mean PM2.5 2052499839 (grain),Monthly source-specific concept
+GIS,Exposure source type (satellite),US 'Air Quality Database' 2052499878,Review type concepts
+GIS,Heat illness and AKI conditions,condition_concept_id 0 (mini vocabulary),Map from full OMOP vocabulary
+Waveform,"HR, mean NN, SDNN, RMSSD, pNN50","Placeholders 2082599104, 2082599511-514",Approve concepts (issue 13)
+Waveform,HRV algorithm and version,Placeholder 2082599521,Algorithm concept class
+Waveform,Derived-from-waveform measurement type,Placeholder 2082599310,Type concept
+Waveform,Wearable (non-hospital) ECG occurrence,Diagnostic ECG 2082499974,Review occurrence concepts
+Both,"Units: ms, bpm, percent",Local placeholders 2082599301-304,Map to standard UCUM concepts

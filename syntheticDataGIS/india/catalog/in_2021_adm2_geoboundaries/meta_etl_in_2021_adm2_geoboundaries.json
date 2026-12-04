@@ -1,0 +1,19 @@
+{
+  "rights": "ODbL-1.0",
+  "structure": "vector",
+  "geometry": "multipolygon",
+  "epsg": "EPSG:4326",
+  "local_epsg": "EPSG:4326",
+  "source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson",
+  "file": [
+    "in_2021_adm2_geoboundaries"
+  ],
+  "extension": "geojson",
+  "download": "wget",
+  "table": "in_2021_adm2_geoboundaries",
+  "format": "geojson",
+  "up": "true",
+  "podID": "gaia-db",
+  "update_frequency": "Never",
+  "checksum": "TBD"
+}

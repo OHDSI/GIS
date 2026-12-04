@@ -1,0 +1,6 @@
+outcome,baseline_monthly_prob,log_or_per_10ugm3_pm25,or_per_10ugm3_pm25,log_or_per_hot_day,or_per_hot_day,log_or_age10,log_or_male,log_or_ses,n_events
+COPD exacerbation,0.0008,0.22314355131420976,1.25,0.0,1.0,0.35,0.15,-0.15,4065
+Asthma exacerbation,0.001,0.13976194237515863,1.15,0.0,1.0,-0.1,-0.1,-0.15,3858
+Heat illness,0.0002,0.0,1.0,0.13976194237515863,1.15,0.1,0.3,-0.25,1730
+Acute kidney injury,0.0005,0.0,1.0,0.03922071315328133,1.04,0.4,0.2,-0.1,2784
+Appendicitis (negative control),0.0004,0.0,1.0,0.0,1.0,-0.15,0.1,0.0,1736

@@ -1,0 +1,106 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dct": "http://purl.org/dc/terms/",
+    "qudt": "http://qudt.org/schema/qudt/"
+  },
+  "@type": "Dataset",
+  "@id": "https://github.com/OHDSI/gaiaCatalog/tree/main/datastore/data/in_south_district_month_exposure",
+  "name": "Monthly PM2.5 and heat exposure by southern India district, 2018-2023",
+  "creator": [
+    {
+      "@type": "Organization",
+      "name": "OHDSI GIS Working Group"
+    }
+  ],
+  "url": "https://github.com/OHDSI/GIS/tree/main/syntheticDataGIS/india",
+  "provider": [
+    {
+      "@type": "Organization",
+      "name": "OHDSI GIS Working Group"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "spatialCoverage": [
+    {
+      "@type": "Place",
+      "name": "Southern India (Andhra Pradesh, Karnataka, Kerala, Puducherry, Tamil Nadu, Telangana)"
+    }
+  ],
+  "temporalCoverage": "2018-01-01/2023-12-31",
+  "type": "Vector Dataset",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "description": "Monthly district series for 129 southern-India districts: PM2.5 from the ACAG V6.GL.03 satellite-derived product (0.1 degree) and the monthly count of hot days (daily maximum 2 m temperature from ERA5-Land above the district's own 95th percentile). Cell values are averaged over grid-cell centres inside each district. Attached to the geoBoundaries ADM2 polygons.",
+  "keywords": [
+    "India",
+    "district",
+    "PM2.5",
+    "heat",
+    "OHDSI tutorial"
+  ],
+  "@language": "en",
+  "measurementTechnique": [
+    {
+      "@type": "DefinedTerm",
+      "description": "GIS Data Structure for Representation",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "dataRepresentation"
+      },
+      "termCode": "vector"
+    },
+    {
+      "@type": "DefinedTerm",
+      "description": "GIS Vector Geometery",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "vectorGeometry"
+      },
+      "termCode": "multipolygon"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://dbpedia.org/resource/Spatial_reference_system",
+      "value": "https://epsg.io/4326"
+    }
+  ],
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "pm25_mean",
+      "description": "Monthly mean PM2.5 (jsonb, date-range keys)",
+      "propertyID": "2052499839",
+      "qudt:dataType": "jsonb",
+      "unitCode": "32964",
+      "unitText": "micrograms/cubic meter",
+      "minValue": "5.57",
+      "maxValue": "95.39",
+      "startDate": "2018-01-01",
+      "endDate": "2023-12-31"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "hot_days_p95",
+      "description": "Days per month above the district's own 95th percentile of daily maximum temperature (jsonb, date-range keys)",
+      "propertyID": "0",
+      "qudt:dataType": "jsonb",
+      "unitCode": "",
+      "unitText": "days",
+      "minValue": "0",
+      "maxValue": "31",
+      "startDate": "2018-01-01",
+      "endDate": "2023-12-31"
+    }
+  ],
+  "version": "2026-12-03",
+  "isBasedOn": [
+    {
+      "@id": "https://gdsc.idsc.miami.edu/details/in_2021_adm2_geoboundaries",
+      "@type": "Dataset",
+      "name": "in_2021_adm2_geoboundaries"
+    }
+  ]
+}

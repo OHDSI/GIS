@@ -1,0 +1,72 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dct": "http://purl.org/dc/terms/",
+    "qudt": "http://qudt.org/schema/qudt/"
+  },
+  "@type": "Dataset",
+  "@id": "https://github.com/OHDSI/gaiaCatalog/tree/main/datastore/data/in_2021_adm2_geoboundaries",
+  "name": "India district boundaries (ADM2), geoBoundaries gbOpen",
+  "creator": [
+    {
+      "@type": "Organization",
+      "name": "OHDSI GIS Working Group"
+    }
+  ],
+  "url": "https://www.geoboundaries.org/",
+  "provider": [
+    {
+      "@type": "Organization",
+      "name": "OHDSI GIS Working Group"
+    }
+  ],
+  "license": "odbl-1.0",
+  "spatialCoverage": [
+    {
+      "@type": "Place",
+      "name": "Southern India (Andhra Pradesh, Karnataka, Kerala, Puducherry, Tamil Nadu, Telangana)"
+    }
+  ],
+  "temporalCoverage": "2018-01-01/2023-12-31",
+  "type": "Vector Dataset",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "description": "District boundaries of India (ADM2, about 2021 vintage) from geoBoundaries gbOpen (Runfola et al. 2020), 735 features keyed by shapeID. Licence ODbL 1.0 (database rights): attribute geoBoundaries and share-alike for derived databases.",
+  "keywords": [
+    "India",
+    "district",
+    "PM2.5",
+    "heat",
+    "OHDSI tutorial"
+  ],
+  "@language": "en",
+  "measurementTechnique": [
+    {
+      "@type": "DefinedTerm",
+      "description": "GIS Data Structure for Representation",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "dataRepresentation"
+      },
+      "termCode": "vector"
+    },
+    {
+      "@type": "DefinedTerm",
+      "description": "GIS Vector Geometery",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "vectorGeometry"
+      },
+      "termCode": "multipolygon"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://dbpedia.org/resource/Spatial_reference_system",
+      "value": "https://epsg.io/4326"
+    }
+  ],
+  "variableMeasured": [],
+  "version": "2026-12-03"
+}

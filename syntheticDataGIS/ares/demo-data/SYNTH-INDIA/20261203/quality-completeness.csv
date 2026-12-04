@@ -1,0 +1,6 @@
+CDM_TABLE_NAME,CDM_FIELD_NAME,SOURCE_VALUE,RECORD_COUNT
+person,race_source_value,,50000
+person,ethnicity_source_value,,50000
+condition_occurrence,condition_source_value,Acute kidney injury,2784
+condition_occurrence,condition_source_value,Appendicitis (negative control),1736
+condition_occurrence,condition_source_value,Heat illness,1730

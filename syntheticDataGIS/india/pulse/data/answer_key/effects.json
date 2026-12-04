@@ -1,0 +1,6 @@
+{
+  "hr_per_hot_day_bpm":0.6,
+  "log_rmssd_per_hot_day":-0.03,
+  "hr_per_10ugm3_pm25":0.0,
+  "log_rmssd_per_10ugm3_pm25":0.0
+}

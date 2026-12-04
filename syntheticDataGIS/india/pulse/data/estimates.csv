@@ -1,0 +1,14 @@
+outcome,exposure,model,truth,estimate,lo95,hi95,n
+Heart rate (bpm),per hot day,crude,0.6,0.552,0.452,0.652,568
+Heart rate (bpm),per hot day,"adjusted (age, sex)",0.6,0.576,0.486,0.666,568
+Heart rate (bpm),per hot day,within person,0.6,0.609,0.542,0.676,568
+Heart rate (bpm),per 10 ug/m3 PM2.5,crude,0.0,-0.222,-0.693,0.25,568
+Heart rate (bpm),per 10 ug/m3 PM2.5,adjusted for heat,0.0,0.179,-0.251,0.609,568
+Heart rate (bpm),per 10 ug/m3 PM2.5,"within person, adjusted for heat",0.0,0.013,-0.416,0.442,568
+RMSSD (% change),per hot day,crude,-2.955,-3.805,-4.312,-3.294,568
+RMSSD (% change),per hot day,"adjusted (age, sex)",-2.955,-3.607,-4.051,-3.162,568
+RMSSD (% change),per hot day,within person,-2.955,-3.225,-3.582,-2.867,568
+RMSSD (% change),per 10 ug/m3 PM2.5,crude,0.0,2.998,0.434,5.627,568
+RMSSD (% change),per 10 ug/m3 PM2.5,adjusted for heat,0.0,0.451,-1.739,2.689,568
+RMSSD (% change),per 10 ug/m3 PM2.5,"within person, adjusted for heat",0.0,-0.013,-2.014,2.029,568
+RMSSD (% change),per hot day,"within person, ALL recordings (no quality filter)",-2.955,-2.671,-4.069,-1.253,600
