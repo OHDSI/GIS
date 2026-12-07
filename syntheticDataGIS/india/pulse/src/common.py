@@ -28,7 +28,6 @@ C_SAMPLERATE, C_RESOLUTION, C_SPS, C_LOW_QUALITY, C_LEAD_II, C_ADU_PER_MV = 2082
 C_HR, C_NOISE = 2082599104, 2082599107
 C_ALGO_HRV = 2082599521
 C_MS, C_BPM, C_MV, C_PCT = 2082599301, 2082599302, 2082599303, 2082599304
-C_DERIVED_TYPE = 2082599310
 # new placeholders
 C_MEAN_NN, C_SDNN, C_RMSSD, C_PNN50 = 2082599511, 2082599512, 2082599513, 2082599514
 LOCAL = {
@@ -36,7 +35,7 @@ LOCAL = {
     C_MEAN_NN: ("Mean NN interval", "Measurement"), C_SDNN: ("SDNN (SD of NN intervals)", "Measurement"),
     C_RMSSD: ("RMSSD (root mean square of successive NN differences)", "Measurement"), C_PNN50: ("pNN50", "Measurement"),
     C_ALGO_HRV: ("Tutorial R-peak HRV detector v1", "Metadata"), C_MS: ("millisecond", "Unit"), C_BPM: ("beats per minute", "Unit"),
-    C_MV: ("millivolt", "Unit"), C_PCT: ("percent", "Unit"), C_DERIVED_TYPE: ("Derived from waveform feature", "Type Concept"),
+    C_MV: ("millivolt", "Unit"), C_PCT: ("percent", "Unit"),
 }
 STANDARD = {C_DIAGNOSTIC_ECG: ("Diagnostic ECG", "Procedure"), C_WFDB: ("WFDB", "WFE File Format"), C_HEA: ("HEA", "WFE File Format"),
             C_DAT: ("DAT", "WFE File Format"), C_SAMPLERATE: ("SAMPLERATE", "WFE Lead"), C_RESOLUTION: ("RESOLUTION", "WFE Lead"),

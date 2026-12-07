@@ -1,14 +1,14 @@
 """Step 4 - effect estimation: heat (hot days in the month of the recording) on heart rate and RMSSD, with PM2.5 as a negative-control exposure.
-Exposure is linked to each recording through the gaiaDB external_exposure rows; outcomes come from MEASUREMENT / waveform_feature."""
+Exposure is linked to each recording through the gaiaDB external_exposure rows; outcomes come straight from waveform_feature."""
 import numpy as np, pandas as pd, statsmodels.formula.api as smf
 from common import *
 
 occ = pd.read_csv(WFE / "waveform_occurrence.csv", parse_dates=["waveform_occurrence_start_datetime"])
-feat = pd.read_csv(WFE / "waveform_feature.csv"); meas = pd.read_csv(OMOP / "measurement.csv")
+feat = pd.read_csv(WFE / "waveform_feature.csv")
 P = pd.read_csv(INDIA / "out" / "persons.csv")
-# features per recording, one row each (via waveform_feature -> measurement_id -> measurement)
-m = feat.merge(meas[["measurement_id", "measurement_source_value"]], on="measurement_id")
-w = m.pivot(index="waveform_occurrence_id", columns="measurement_source_value", values="value_as_number")
+# features per recording, one row each, read directly from waveform_feature (feature name = prefix of algorithm_source_value)
+feat["feature"] = feat.algorithm_source_value.str.split(":").str[0]
+w = feat.pivot(index="waveform_occurrence_id", columns="feature", values="value_as_number")
 lq = feat.groupby("waveform_occurrence_id").value_as_concept_id.apply(lambda s: s.notna().any()).rename("low_quality")
 d = occ.set_index("waveform_occurrence_id")[["person_id", "waveform_occurrence_start_datetime"]].join(w).join(lq).reset_index()
 d["month"] = d.waveform_occurrence_start_datetime.dt.to_period("M").dt.to_timestamp()

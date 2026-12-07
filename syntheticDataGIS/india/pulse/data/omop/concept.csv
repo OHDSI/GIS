@@ -15,7 +15,6 @@ concept_id,concept_name,domain_id,vocabulary_id
 2082599302,beats per minute,Unit,TutorialLocal
 2082599303,millivolt,Unit,TutorialLocal
 2082599304,percent,Unit,TutorialLocal
-2082599310,Derived from waveform feature,Type Concept,TutorialLocal
 2082599511,Mean NN interval,Measurement,TutorialLocal
 2082599512,SDNN (SD of NN intervals),Measurement,TutorialLocal
 2082599513,RMSSD (root mean square of successive NN differences),Measurement,TutorialLocal

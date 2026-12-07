@@ -1,4 +1,5 @@
-"""Step 3 - R-peak detector and HRV features -> MEASUREMENT + waveform_feature (provenance), linked by measurement_id."""
+"""Step 3 - R-peak detector and HRV features -> waveform_feature only. Features are not copied into MEASUREMENT;
+the feature name is carried in algorithm_source_value as '<KEY>: <detector> (<definition>)'."""
 import numpy as np, pandas as pd, wfdb
 from scipy.signal import butter, sosfiltfilt, find_peaks
 from common import *
@@ -38,24 +39,21 @@ def main():
     reg = pd.read_csv(WFE / "waveform_registry.csv"); chan = pd.read_csv(WFE / "waveform_channel_metadata.csv")
     dat = reg[reg.file_extension_source_value == ".dat"].set_index("waveform_occurrence_id")
     ch = chan[chan.metadata_source_value == "sampling_rate"].set_index("waveform_registry_id").waveform_channel_metadata_id
-    meas, feat, mid, fid = [], [], 0, 0
+    feat, fid = [], 0
     for o in occ.itertuples():
         r = wfdb.rdrecord(str(WFDB / o.waveform_occurrence_source_value)); f = analyze(r.p_signal[:, 0])
         rid = int(dat.loc[o.waveform_occurrence_id, "waveform_registry_id"]); t0, t1 = o.waveform_occurrence_start_datetime, o.waveform_occurrence_end_datetime
         for key, mc, uc, ut, atxt in FEATURES:
             v = f.get(key)
             if v is None or pd.isna(v): continue
-            mid += 1; fid += 1
-            meas.append(dict(measurement_id=mid, person_id=o.person_id, measurement_concept_id=mc, measurement_date=t0.date(), measurement_datetime=t0,
-                             measurement_type_concept_id=C_DERIVED_TYPE, operator_concept_id=0, value_as_number=round(float(v), 3), value_as_concept_id=0,
-                             unit_concept_id=uc, visit_occurrence_id="", measurement_source_value=f"ECG_{key.upper()}", unit_source_value=ut))
+            fid += 1
             feat.append(dict(waveform_feature_id=fid, waveform_occurrence_id=o.waveform_occurrence_id, waveform_registry_id=rid,
-                             waveform_channel_metadata_id=int(ch[rid]), measurement_id=mid, observation_id="", algorithm_concept_id=C_ALGO_HRV,
-                             algorithm_source_value=f"tutorial R-peak HRV detector v1 ({atxt})", anatomic_site_concept_id="",
+                             waveform_channel_metadata_id=int(ch[rid]), measurement_id="", observation_id="", algorithm_concept_id=C_ALGO_HRV,
+                             algorithm_source_value=f"ECG_{key.upper()}: tutorial R-peak HRV detector v1 ({atxt})", anatomic_site_concept_id="",
                              waveform_feature_start_timestamp=t0.time(), waveform_feature_end_timestamp=t1.time(), is_feature_overflow=False,
                              value_as_number=round(float(v), 3), value_as_concept_id=C_LOW_QUALITY if f["low_quality"] else "", value_as_string="",
                              value_is_a_registry_file=False, unit_concept_id=uc, unit_source_value=ut))
-    pd.DataFrame(meas).to_csv(OMOP / "measurement.csv", index=False); pd.DataFrame(feat).to_csv(WFE / "waveform_feature.csv", index=False)
+    pd.DataFrame(feat).to_csv(WFE / "waveform_feature.csv", index=False)
     print(f"features={len(feat)}; low-quality recordings={int(sum(1 for x in feat if x['value_as_concept_id'] != '') / len(FEATURES))}")
 
 

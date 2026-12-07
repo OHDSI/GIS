@@ -16,7 +16,7 @@ pip install numpy pandas scipy wfdb statsmodels matplotlib
 cd src
 python simulate.py          # persons, recordings (WFDB, ~45 MB, not committed), manifest, answer key
 python etl_waveform.py      # WFDB + manifest -> waveform_occurrence / registry / channel_metadata, concept.csv
-python extract_features.py  # R-peak detector -> MEASUREMENT + waveform_feature
+python extract_features.py  # R-peak detector -> waveform_feature (not MEASUREMENT)
 python export_exposure.py   # the 300 persons' gaiaDB exposure rows (needs ../out/gaia/external_exposure.csv)
 python estimate.py          # joins features to exposure, fits the models
 python make_figures.py ../figures
@@ -41,4 +41,4 @@ Quality-filtered recordings (568 of 600):
 
 ## Gaps
 
-Heart rate, mean NN, SDNN, RMSSD, pNN50, the HRV algorithm, the derived-from-waveform type and the units are tutorial placeholders (2082599xxx), not approved vocabulary; WaveformWG issue 13 asks for them. Wearable recordings reuse the `Diagnostic ECG` occurrence concept and have no visit. See `../vocabulary_gaps.csv`.
+Heart rate, mean NN, SDNN, RMSSD, pNN50, the HRV algorithm and the units are tutorial placeholders (2082599xxx), not approved vocabulary; WaveformWG issue 13 asks for them. Wearable recordings reuse the `Diagnostic ECG` occurrence concept and have no visit. See `../vocabulary_gaps.csv`.
