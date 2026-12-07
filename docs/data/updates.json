@@ -2,6 +2,15 @@
  "_readme": "Add one object per update. 'date' (YYYY-MM-DD) is required; the site sorts newest first and the home page shows the three most recent. 'body' is plain text. 'links' is a list of {label, url}; urls are absolute https:// or relative site paths.",
  "updates": [
   {
+   "date": "2026-12-07",
+   "title": "South India synthetic example: real PM2.5 and heat exposure with known effects",
+   "body": "A new synthetic example places 50,000 persons in 129 districts of Andhra Pradesh, Karnataka, Kerala, Puducherry, Tamil Nadu and Telangana and links them, through the Gaia pipeline, to real monthly district PM2.5 and extreme-heat days (2018-2023). Five outcomes are drawn from a documented risk model, so the estimates can be checked against an answer key. It shows the toolchain working outside the US, with district boundaries, and the vocabulary gaps it exposes are listed. The example is also loaded as a second source in the ARES demo, and a companion example links heat exposure to heart rate variability from synthetic wearable ECGs. Persons, residences and clinical events are synthetic; the exposure data carry their own licences and credits, listed in the README.",
+   "links": [
+    {"label": "South India example", "url": "https://github.com/OHDSI/GIS/tree/main/syntheticDataGIS/india"},
+    {"label": "Heat and heart rate variability (Place and Pulse)", "url": "https://github.com/OHDSI/GIS/tree/main/syntheticDataGIS/india/pulse"}
+   ]
+  },
+  {
    "date": "2026-11-13",
    "title": "Voronoi tessellation and nearest-monitor joins for point data",
    "body": "gaiaDB can now turn a point source such as a monitor network into Voronoi cells and join them to where patients live, so every person gets the value of their nearest monitor, or use a nearest-point join that can also weight the nearest few monitors by distance. A new example compares these with the distance buffer, which gives many persons no monitor or several, using simulated monitor networks of different density and an answer key.",
