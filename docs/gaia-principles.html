@@ -938,13 +938,12 @@ value</td>
 </div>
 </div>
 </div>
-<div id="catalog-entries-and-functional-metadata"
-class="section level1">
-<h1><strong>Catalog Entries and Functional Metadata</strong></h1>
+<div id="catalog-entries-and-technical-metadata" class="section level1">
+<h1><strong>Catalog Entries and Technical Metadata</strong></h1>
 <p><br></p>
 <p>A catalog entry holds everything needed to retrieve and load one
-dataset. Besides the descriptive metadata that makes a dataset findable,
-it carries <strong>functional metadata</strong>: machine-actionable
+dataset. Besides the discovery metadata that makes a dataset findable,
+it carries <strong>technical metadata</strong>: machine-actionable
 instructions that gaiaDB acts on.</p>
 <div id="what-a-catalog-entry-contains" class="section level2">
 <h2>What a catalog entry contains</h2>
@@ -1010,13 +1009,13 @@ by hand for each dataset.</p>
 </div>
 <div id="why-a-central-catalog" class="section level2">
 <h2>Why a central catalog</h2>
-<p><strong>Without functional metadata</strong>: manual download of each
+<p><strong>Without technical metadata</strong>: manual download of each
 dataset, custom transformation code for each source, undocumented ETL,
 duplicated effort across sites.</p>
-<p><strong>With functional metadata</strong>: retrieval from the source
+<p><strong>With technical metadata</strong>: retrieval from the source
 URL, a standard transformation, a documented and reproducible pipeline,
 and ETL logic shared across the community.</p>
-<p>Functional metadata is hosted centrally in
+<p>Technical metadata is hosted centrally in
 <strong>gaiaCatalog</strong>, not the datasets themselves, so storage is
 light, there is a single source of truth for each source, and any Gaia
 instance can ingest a dataset from its entry.</p>
