@@ -67,7 +67,7 @@ Gaia consists of multiple interconnected components:
 - Calls functions defined in gaiaDB; no processing logic of its own
 
 **[gaiaCatalog](gaiaCatalog.html)** - Metadata catalog
-- Functional metadata for publicly-hosted geospatial datasets
+- Technical metadata for publicly-hosted geospatial datasets
 - Schema.org-compliant dataset descriptions
 - ETL instructions (generated scripts) for automated retrieval and loading
 - Federated metadata sharing
@@ -173,8 +173,8 @@ The Gaia Framework consists of three main components working together:
 
 **[gaiaCatalog](gaiaCatalog.html)** provides data discovery and metadata management:
 
-- **Descriptive metadata**: Facilitates search and discovery of datasets
-- **Functional metadata**: Machine-actionable ETL instructions
+- **Discovery metadata**: Facilitates search and discovery of datasets
+- **Technical metadata**: Machine-actionable ETL instructions
 - **Schema.org compliance**: Standard metadata format for interoperability
 - **Centralized repository**: Reduces duplication of ETL development effort
 - **Version control**: Track dataset versions and transformation recipes
@@ -268,7 +268,7 @@ See [Get Started](get-started.html) for detailed deployment and onboarding instr
 ### **Learn More**
 
 - **[Architecture](developer-architecture.html)**: Technical details and data flows
-- **[Design Principles](gaia-principles.html)**: Schema design and functional metadata
+- **[Design Principles](gaia-principles.html)**: Schema design and technical metadata
 - **[Vocabulary](vocabulary.html)**: OMOP GIS vocabulary package
 - **[Schema Extensions](schema-extensions.html)**: OMOP CDM extensions
 

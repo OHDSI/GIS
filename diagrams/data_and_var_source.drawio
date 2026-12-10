@@ -314,7 +314,7 @@
         <mxCell id="6Su6K1njeISQVqmTv5eZ-1" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.star;fillColor=#99CCFF;" vertex="1" parent="1">
           <mxGeometry x="770" y="895" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="6Su6K1njeISQVqmTv5eZ-3" value="Functional Metadata" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;fontSize=15;" vertex="1" parent="1">
+        <mxCell id="6Su6K1njeISQVqmTv5eZ-3" value="Technical Metadata" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="800" y="890" width="150" height="40" as="geometry">
             <mxRectangle width="250" height="30" as="alternateBounds" />
           </mxGeometry>

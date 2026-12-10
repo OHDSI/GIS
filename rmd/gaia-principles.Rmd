@@ -244,11 +244,11 @@ Two template tables, `backbone.geom_template` and `backbone.attr_template`, are 
 
 ---
 
-# **Catalog Entries and Functional Metadata**
+# **Catalog Entries and Technical Metadata**
 
 <br>
 
-A catalog entry holds everything needed to retrieve and load one dataset. Besides the descriptive metadata that makes a dataset findable, it carries **functional metadata**: machine-actionable instructions that gaiaDB acts on.
+A catalog entry holds everything needed to retrieve and load one dataset. Besides the discovery metadata that makes a dataset findable, it carries **technical metadata**: machine-actionable instructions that gaiaDB acts on.
 
 ## What a catalog entry contains
 
@@ -278,11 +278,11 @@ The two shell scripts are the retrieval and transformation logic for that source
 
 ## Why a central catalog
 
-**Without functional metadata**: manual download of each dataset, custom transformation code for each source, undocumented ETL, duplicated effort across sites.
+**Without technical metadata**: manual download of each dataset, custom transformation code for each source, undocumented ETL, duplicated effort across sites.
 
-**With functional metadata**: retrieval from the source URL, a standard transformation, a documented and reproducible pipeline, and ETL logic shared across the community.
+**With technical metadata**: retrieval from the source URL, a standard transformation, a documented and reproducible pipeline, and ETL logic shared across the community.
 
-Functional metadata is hosted centrally in **gaiaCatalog**, not the datasets themselves, so storage is light, there is a single source of truth for each source, and any Gaia instance can ingest a dataset from its entry.
+Technical metadata is hosted centrally in **gaiaCatalog**, not the datasets themselves, so storage is light, there is a single source of truth for each source, and any Gaia instance can ingest a dataset from its entry.
 
 ## How an entry is created
 
