@@ -1,4 +1,18 @@
 checkName,checkLevel,cdmTableName,category,subcategory,context,cdmFieldName,conceptId,unitConceptId,CDM_SOURCE_NAME,CDM_SOURCE_ABBREVIATION,CDM_SOURCE_KEY,RELEASE_NAME,RELEASE_ID
+measurePersonCompleteness,TABLE,VISIT_OCCURRENCE,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measurePersonCompleteness,TABLE,DRUG_EXPOSURE,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measurePersonCompleteness,TABLE,PROCEDURE_OCCURRENCE,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measurePersonCompleteness,TABLE,MEASUREMENT,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measurePersonCompleteness,TABLE,OBSERVATION,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measurePersonCompleteness,TABLE,DRUG_ERA,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measurePersonCompleteness,TABLE,CONDITION_ERA,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+measureConditionEraCompleteness,TABLE,CONDITION_ERA,Completeness,,Validation,,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+isForeignKey,FIELD,CONDITION_OCCURRENCE,Conformance,Relational,Verification,CONDITION_CONCEPT_ID,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+isForeignKey,FIELD,LOCATION,Conformance,Relational,Verification,COUNTRY_CONCEPT_ID,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+isForeignKey,FIELD,PERSON,Conformance,Relational,Verification,ETHNICITY_CONCEPT_ID,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+isForeignKey,FIELD,PERSON,Conformance,Relational,Verification,RACE_CONCEPT_ID,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+standardConceptRecordCompleteness,FIELD,CONDITION_OCCURRENCE,Completeness,,Verification,CONDITION_CONCEPT_ID,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
+sourceValueCompleteness,FIELD,CONDITION_OCCURRENCE,Completeness,,Verification,CONDITION_SOURCE_VALUE,,,Synthetic European NUTS Exposure Dataset,SYNTH-EUROPE,SYNTH-EUROPE,2026-12-16,20261216
 measurePersonCompleteness,TABLE,VISIT_OCCURRENCE,Completeness,,Validation,,,,Synthetic GIS/SDOH Dataset,SYNTH-GIS,SYNTH-GIS,2026-10-05,20261005
 measurePersonCompleteness,TABLE,DRUG_ERA,Completeness,,Validation,,,,Synthetic GIS/SDOH Dataset,SYNTH-GIS,SYNTH-GIS,2026-10-05,20261005
 measurePersonCompleteness,TABLE,CONDITION_ERA,Completeness,,Validation,,,,Synthetic GIS/SDOH Dataset,SYNTH-GIS,SYNTH-GIS,2026-10-05,20261005

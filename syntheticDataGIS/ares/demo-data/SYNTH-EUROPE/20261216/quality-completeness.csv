@@ -1,0 +1,6 @@
+CDM_TABLE_NAME,CDM_FIELD_NAME,SOURCE_VALUE,RECORD_COUNT
+person,race_source_value,,30000
+person,ethnicity_source_value,,30000
+condition_occurrence,condition_source_value,Ischaemic heart disease,1243
+condition_occurrence,condition_source_value,Depression,1022
+condition_occurrence,condition_source_value,Appendicitis (negative control),818

@@ -1,0 +1,199 @@
+nuts3,nuts2,country,name,degurba
+AT111,AT11,AT,"Mittelburgenland",3
+AT112,AT11,AT,"Nordburgenland",3
+AT113,AT11,AT,"Südburgenland",3
+AT121,AT12,AT,"Mostviertel-Eisenwurzen",3
+AT122,AT12,AT,"Niederösterreich-Süd",2
+AT123,AT12,AT,"Sankt Pölten",3
+AT124,AT12,AT,"Waldviertel",3
+AT125,AT12,AT,"Weinviertel",3
+AT126,AT12,AT,"Wiener Umland/Nordteil",1
+AT127,AT12,AT,"Wiener Umland/Südteil",2
+AT130,AT13,AT,"Wien",1
+AT211,AT21,AT,"Klagenfurt-Villach",2
+AT212,AT21,AT,"Oberkärnten",3
+AT213,AT21,AT,"Unterkärnten",3
+AT221,AT22,AT,"Graz",2
+AT222,AT22,AT,"Liezen",3
+AT223,AT22,AT,"Östliche Obersteiermark",2
+AT224,AT22,AT,"Oststeiermark",3
+AT225,AT22,AT,"West- und Südsteiermark",3
+AT226,AT22,AT,"Westliche Obersteiermark",3
+AT311,AT31,AT,"Innviertel",3
+AT312,AT31,AT,"Linz-Wels",2
+AT313,AT31,AT,"Mühlviertel",3
+AT314,AT31,AT,"Steyr-Kirchdorf",3
+AT315,AT31,AT,"Traunviertel",3
+AT321,AT32,AT,"Lungau",3
+AT322,AT32,AT,"Pinzgau-Pongau",3
+AT323,AT32,AT,"Salzburg und Umgebung",2
+AT331,AT33,AT,"Außerfern",3
+AT332,AT33,AT,"Innsbruck",1
+AT333,AT33,AT,"Osttirol",3
+AT334,AT33,AT,"Tiroler Oberland",3
+AT335,AT33,AT,"Tiroler Unterland",3
+AT341,AT34,AT,"Bludenz-Bregenzer Wald",3
+AT342,AT34,AT,"Rheintal-Bodenseegebiet",1
+ES111,ES11,ES,"A Coruña",2
+ES112,ES11,ES,"Lugo",3
+ES113,ES11,ES,"Ourense",3
+ES114,ES11,ES,"Pontevedra",2
+ES120,ES12,ES,"Asturias",2
+ES130,ES13,ES,"Cantabria",2
+ES211,ES21,ES,"Araba/Álava",1
+ES212,ES21,ES,"Gipuzkoa",1
+ES213,ES21,ES,"Bizkaia",1
+ES220,ES22,ES,"Navarra",2
+ES230,ES23,ES,"La Rioja",2
+ES241,ES24,ES,"Huesca",2
+ES242,ES24,ES,"Teruel",3
+ES243,ES24,ES,"Zaragoza",1
+ES300,ES30,ES,"Madrid",1
+ES411,ES41,ES,"Ávila",3
+ES412,ES41,ES,"Burgos",2
+ES413,ES41,ES,"León",2
+ES414,ES41,ES,"Palencia",2
+ES415,ES41,ES,"Salamanca",2
+ES416,ES41,ES,"Segovia",3
+ES417,ES41,ES,"Soria",3
+ES418,ES41,ES,"Valladolid",2
+ES419,ES41,ES,"Zamora",3
+ES421,ES42,ES,"Albacete",2
+ES422,ES42,ES,"Ciudad Real",2
+ES423,ES42,ES,"Cuenca",3
+ES424,ES42,ES,"Guadalajara",2
+ES425,ES42,ES,"Toledo",2
+ES431,ES43,ES,"Badajoz",2
+ES432,ES43,ES,"Cáceres",2
+ES511,ES51,ES,"Barcelona",1
+ES512,ES51,ES,"Girona",2
+ES513,ES51,ES,"Lleida",2
+ES514,ES51,ES,"Tarragona",2
+ES521,ES52,ES,"Alicante/Alacant",1
+ES522,ES52,ES,"Castellón/Castelló",2
+ES523,ES52,ES,"Valencia/València",1
+ES531,ES53,ES,"Eivissa y Formentera",2
+ES532,ES53,ES,"Mallorca",1
+ES533,ES53,ES,"Menorca",2
+ES611,ES61,ES,"Almería",2
+ES612,ES61,ES,"Cádiz",1
+ES613,ES61,ES,"Córdoba",1
+ES614,ES61,ES,"Granada",2
+ES615,ES61,ES,"Huelva",2
+ES616,ES61,ES,"Jaén",2
+ES617,ES61,ES,"Málaga",1
+ES618,ES61,ES,"Sevilla",1
+ES620,ES62,ES,"Murcia",1
+NL111,NL11,NL,"Oost-Groningen",2
+NL112,NL11,NL,"Delfzijl en omgeving",2
+NL113,NL11,NL,"Overig Groningen",2
+NL124,NL12,NL,"Noord-Friesland",2
+NL125,NL12,NL,"Zuidwest-Friesland",2
+NL126,NL12,NL,"Zuidoost-Friesland",2
+NL131,NL13,NL,"Noord-Drenthe",2
+NL132,NL13,NL,"Zuidoost-Drenthe",2
+NL133,NL13,NL,"Zuidwest-Drenthe",2
+NL211,NL21,NL,"Noord-Overijssel",2
+NL212,NL21,NL,"Zuidwest-Overijssel",2
+NL213,NL21,NL,"Twente",1
+NL221,NL22,NL,"Veluwe",1
+NL224,NL22,NL,"Zuidwest-Gelderland",2
+NL225,NL22,NL,"Achterhoek",2
+NL226,NL22,NL,"Arnhem/Nijmegen",1
+NL230,NL23,NL,"Flevoland",1
+NL310,NL31,NL,"Utrecht",1
+NL321,NL32,NL,"Kop van Noord-Holland",1
+NL323,NL32,NL,"IJmond",1
+NL324,NL32,NL,"Agglomeratie Haarlem",1
+NL325,NL32,NL,"Zaanstreek",1
+NL327,NL32,NL,"Het Gooi en Vechtstreek",1
+NL328,NL32,NL,"Alkmaar en omgeving",1
+NL329,NL32,NL,"Groot-Amsterdam",1
+NL332,NL33,NL,"Agglomeratie ’s-Gravenhage",1
+NL333,NL33,NL,"Delft en Westland",1
+NL337,NL33,NL,"Agglomeratie Leiden en Bollenstreek",1
+NL33A,NL33,NL,"Zuidoost-Zuid-Holland",1
+NL33B,NL33,NL,"Oost-Zuid-Holland",1
+NL33C,NL33,NL,"Groot-Rijnmond",1
+NL341,NL34,NL,"Zeeuwsch-Vlaanderen",3
+NL342,NL34,NL,"Overig Zeeland",2
+NL411,NL41,NL,"West-Noord-Brabant",1
+NL412,NL41,NL,"Midden-Noord-Brabant",1
+NL413,NL41,NL,"Noordoost-Noord-Brabant",2
+NL414,NL41,NL,"Zuidoost-Noord-Brabant",1
+NL421,NL42,NL,"Noord-Limburg",2
+NL422,NL42,NL,"Midden-Limburg",2
+NL423,NL42,NL,"Zuid-Limburg",1
+PL213,PL21,PL,"Miasto Kraków",1
+PL214,PL21,PL,"Krakowski",2
+PL217,PL21,PL,"Tarnowski",3
+PL218,PL21,PL,"Nowosądecki",3
+PL219,PL21,PL,"Nowotarski",3
+PL21A,PL21,PL,"Oświęcimski",2
+PL224,PL22,PL,"Częstochowski",2
+PL225,PL22,PL,"Bielski",2
+PL227,PL22,PL,"Rybnicki",1
+PL228,PL22,PL,"Bytomski",1
+PL229,PL22,PL,"Gliwicki",1
+PL22A,PL22,PL,"Katowicki",1
+PL22B,PL22,PL,"Sosnowiecki",1
+PL22C,PL22,PL,"Tyski",1
+PL411,PL41,PL,"Pilski",3
+PL414,PL41,PL,"Koniński",3
+PL415,PL41,PL,"Miasto Poznań",1
+PL416,PL41,PL,"Kaliski",3
+PL417,PL41,PL,"Leszczyński",3
+PL418,PL41,PL,"Poznański",2
+PL424,PL42,PL,"Miasto Szczecin",2
+PL426,PL42,PL,"Koszaliński",2
+PL427,PL42,PL,"Szczecinecko-pyrzycki",3
+PL428,PL42,PL,"Szczeciński",2
+PL431,PL43,PL,"Gorzowski",2
+PL432,PL43,PL,"Zielonogórski",2
+PL514,PL51,PL,"Miasto Wrocław",1
+PL515,PL51,PL,"Jeleniogórski",2
+PL516,PL51,PL,"Legnicko-głogowski",2
+PL517,PL51,PL,"Wałbrzyski",2
+PL518,PL51,PL,"Wrocławski",2
+PL523,PL52,PL,"Nyski",3
+PL524,PL52,PL,"Opolski",2
+PL613,PL61,PL,"Bydgosko-toruński",1
+PL616,PL61,PL,"Grudziądzki",3
+PL617,PL61,PL,"Inowrocławski",3
+PL618,PL61,PL,"Świecki",3
+PL619,PL61,PL,"Włocławski",3
+PL621,PL62,PL,"Elbląski",2
+PL622,PL62,PL,"Olsztyński",2
+PL623,PL62,PL,"Ełcki",2
+PL633,PL63,PL,"Trójmiejski",1
+PL634,PL63,PL,"Gdański",2
+PL636,PL63,PL,"Słupski",2
+PL637,PL63,PL,"Chojnicki",3
+PL638,PL63,PL,"Starogardzki",2
+PL711,PL71,PL,"Miasto Łódź",1
+PL712,PL71,PL,"Łódzki",1
+PL713,PL71,PL,"Piotrkowski",3
+PL714,PL71,PL,"Sieradzki",3
+PL715,PL71,PL,"Skierniewicki",3
+PL721,PL72,PL,"Kielecki",2
+PL722,PL72,PL,"Sandomiersko-jędrzejowski",3
+PL811,PL81,PL,"Bialski",3
+PL812,PL81,PL,"Chełmsko-zamojski",3
+PL814,PL81,PL,"Lubelski",2
+PL815,PL81,PL,"Puławski",3
+PL821,PL82,PL,"Krośnieński",3
+PL822,PL82,PL,"Przemyski",3
+PL823,PL82,PL,"Rzeszowski",3
+PL824,PL82,PL,"Tarnobrzeski",3
+PL841,PL84,PL,"Białostocki",2
+PL842,PL84,PL,"Łomżyński",3
+PL843,PL84,PL,"Suwalski",3
+PL911,PL91,PL,"Miasto Warszawa",1
+PL912,PL91,PL,"Warszawski wschodni",2
+PL913,PL91,PL,"Warszawski zachodni",2
+PL921,PL92,PL,"Radomski",2
+PL922,PL92,PL,"Ciechanowski",3
+PL923,PL92,PL,"Płocki",3
+PL924,PL92,PL,"Ostrołęcki",3
+PL925,PL92,PL,"Siedlecki",3
+PL926,PL92,PL,"Żyrardowski",3

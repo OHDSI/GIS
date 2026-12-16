@@ -1,1 +1,2 @@
 CDM_TABLE_NAME,CDM_FIELD_NAME,SOURCE_VALUE,RECORD_COUNT,DATA_SOURCE_COUNT,DATA_SOURCES
+condition_occurrence,condition_source_value,Appendicitis (negative control),2554,2,"SYNTH-EUROPE,SYNTH-INDIA"
